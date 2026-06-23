@@ -64,15 +64,15 @@ Gotcha I hit during a similar migration: Docker pull failed inside the LXC becau
 Added `smartctl\_exporter` to the Proxmox host (needs root for SMART access) feeding into Prometheus. Recorded baseline values so future degradation is visible. My current drives are showing 0 reallocated sectors and 0 pending sectors at \~600 hours powered-on — healthy.
 ## Things I've gotten hands-on with
 
-\*\*Linux\*\* — daily CLI work across 4 hosts; comfortable reading logs, managing systemd services, navigating filesystems
-\*\*Proxmox / virtualization\*\* — running VMs and LXCs (privileged and unprivileged), resource sizing, basic networking
-\*\*Docker / Compose\*\* — orchestrating \~20 personal services across multiple stacks with compose files
-\*\*ZFS\*\* — set up mirror pools, configured snapshots and quotas, learned to read pool status
-\*\*Monitoring\*\* — Prometheus scrape configs, Grafana dashboards, multiple exporters (node, cAdvisor, smartctl)
-\*\*DNS\*\* — operating AdGuard Home for network-wide ad blocking and resolution
-\*\*Tailscale\*\* — mesh VPN for remote access; using Tailscale Serve to expose internal services with HTTPS
-\*\*Backups\*\* — ZFS snapshots, external drive rotation, layered approach
-\*\*Documentation\*\* — keeping operational notes that I actually use (incident log, project tracker, service reference)
+**Linux** — daily CLI work across 4 hosts; comfortable reading logs, managing systemd services, navigating filesystems
+**Proxmox / virtualization** — running VMs and LXCs (privileged and unprivileged), resource sizing, basic networking
+**Docker / Compose** — orchestrating \~20 personal services across multiple stacks with compose files
+**ZFS** — set up mirror pools, configured snapshots and quotas, learned to read pool status
+**Monitoring** — Prometheus scrape configs, Grafana dashboards, multiple exporters (node, cAdvisor, smartctl)
+**DNS** — operating AdGuard Home for network-wide ad blocking and resolution
+**Tailscale** — mesh VPN for remote access; using Tailscale Serve to expose internal services with HTTPS
+**Backups** — ZFS snapshots, external drive rotation, layered approach
+**Documentation** — keeping operational notes that I actually use (incident log, project tracker, service reference)
 ## What's next
 - Setting up Alertmanager so I get notified about actual issues (drive degradation, services down) rather than checking dashboards manually
 - A secondary Proxmox node eventually, for ZFS replication / actual offsite backup (with a third device acting as a QDevice to keep quorum alive if either node goes down)
